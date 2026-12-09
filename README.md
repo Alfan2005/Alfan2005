@@ -1,88 +1,101 @@
 <div align="center">
 
-  <!-- Dynamic Monochrome Typing Header -->
-  <a href="https://alfanmahardhika.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FAFAFA&center=true&vCenter=true&width=760&lines=Alfan+Mahardhika+Yuda+Prajakusuma;CloudSecOps+%26+Kubernetes+Security;Blue+Team+%26+SOC+Incident+Response;Full-Stack+Software+Engineering" alt="Alfan Mahardhika Typing Header" />
-  </a>
-
+  <h1>Alfan Mahardhika Yuda Prajakusuma</h1>
   <p>
-    <strong>S1 Teknik Informatika — Universitas Negeri Surabaya (Semester 5 • IPK 3.67/4.00)</strong><br />
-    Berfokus pada pertahanan sistem (<em>Blue Team &amp; SOC</em>), keamanan infrastruktur <em>Cloud &amp; Kubernetes</em>, serta rekayasa perangkat lunak modern.
+    <strong>CloudSecOps &bull; Kubernetes Security &bull; Blue Team / SOC &bull; Full-Stack Developer</strong>
   </p>
 
-  <!-- Direct Action Badges -->
+  <!-- Dynamic Typing Subtitle -->
+  <a href="https://alfanmahardhika.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=S1+Teknik+Informatika+%E2%80%94+Universitas+Negeri+Surabaya+(IPK+3.67%2F4.00);Cloud+Security+%26+Kubernetes+Hardening+(AWS+%7C+Azure+%7C+Falco+eBPF);Security+Operations+Center+(SOC)+%26+MITRE+ATT%26CK+Detection;Full-Stack+Web+Engineering+%26+IoT+Data+Pipelines" alt="Typing Animation" />
+  </a>
+
+  <br />
+
+  <!-- Social, Portfolio & Profile Counter Badges -->
   <p>
     <a href="https://alfanmahardhika.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio_Web-alfanmahardhika.vercel.app-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Web" />
+      <img src="https://img.shields.io/badge/Portfolio_Web-alfanmahardhika.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Web" />
     </a>
     <a href="https://www.linkedin.com/in/alfan-mahardhika-yud-a-p-46a9b9350" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Alfan_Mahardhika-161b22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-Alfan_Mahardhika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:mahardhikayp86@gmail.com">
-      <img src="https://img.shields.io/badge/Email-mahardhikayp86%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-mahardhikayp86%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
+    <img src="https://komarev.com/ghpvc/?username=Alfan2005&label=Profile+Views&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
   </p>
 
 </div>
 
 ---
 
-### `// 01. TENTANG SAYA`
+### Tentang Saya
 
 ```yaml
-nama: Alfan Mahardhika Yuda Prajakusuma
-lokasi: Surabaya, Jawa Timur, Indonesia
-pendidikan: S1 Teknik Informatika — Universitas Negeri Surabaya (IPK 3.67/4.00)
-fokus_utama:
+nama        : Alfan Mahardhika Yuda Prajakusuma
+lokasi      : Surabaya, Jawa Timur, Indonesia
+pendidikan  : S1 Teknik Informatika — Universitas Negeri Surabaya (Semester 5 • IPK 3.67/4.00)
+fokus_utama :
   - Cloud Security & CloudSecOps (AWS, Microsoft Azure, Kubernetes)
   - Security Operations Center (SOC), SIEM & Incident Response (MITRE ATT&CK / NIST SP 800-61)
   - Full-Stack Web Development & IoT Telemetry Pipeline
-bootcamp:
+bootcamp    :
   - Merdeka Siber — Cybersecurity Bootcamp (On-going)
   - Digital Skola — Cloud Engineer Bootcamp (Predikat: Excellent)
-portofolio: https://alfanmahardhika.vercel.app
+portofolio  : https://alfanmahardhika.vercel.app
 ```
 
 ---
 
-### `// 02. SERTIFIKASI & VERIFIED DIGITAL BADGES`
+### Sertifikasi & Verified Digital Badges
 
 <table width="100%">
   <thead>
     <tr>
-      <th align="left">Kredensial / Sertifikasi</th>
-      <th align="left">Penerbit</th>
-      <th align="left">ID Verifikasi</th>
-      <th align="left">Masa Berlaku</th>
+      <th align="left" width="26%">Kredensial</th>
+      <th align="left" width="26%">Penerbit</th>
+      <th align="left" width="28%">ID Verifikasi</th>
+      <th align="left" width="20%">Masa Berlaku</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Fortinet NSE 3 Certified in Cybersecurity</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Fortinet-NSE_3_Certified-EE3124?style=flat-square&logo=fortinet&logoColor=white" alt="Fortinet NSE 3" />
+      </td>
       <td>Fortinet Training Institute</td>
       <td><code>0444929898AM</code></td>
       <td>Des 2026 – Des 2028</td>
     </tr>
     <tr>
-      <td><strong>ISC2 Candidate</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/ISC2-Candidate-00A859?style=flat-square&logo=isc2&logoColor=white" alt="ISC2 Candidate" />
+      </td>
       <td>ISC2 (Credly Verified)</td>
       <td><code>6827a761-b0cd-443c-a73f-b215f8ce5b9b</code></td>
       <td>Mei 2026 – Mei 2027</td>
     </tr>
     <tr>
-      <td><strong>AWS Knowledge: Cloud Essentials</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/AWS-Cloud_Essentials-FF9900?style=flat-square&logo=amazonwebservices&logoColor=232F3E" alt="AWS Cloud Essentials" />
+      </td>
       <td>Amazon Web Services (AWS)</td>
       <td><code>13569982-2a15-4cc8-be3e-35768509fd43</code></td>
       <td>Jul 2026 – Tidak Kedaluwarsa</td>
     </tr>
     <tr>
-      <td><strong>Siswa Tersertifikasi Gemini (Universitas)</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Google-Gemini_Certified-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini Certified" />
+      </td>
       <td>Google for Education</td>
       <td><code>GFE-GEMINI-2026</code></td>
       <td>Sep 2026 – Sep 2029</td>
     </tr>
     <tr>
-      <td><strong>Cloud Engineer Bootcamp (Excellent)</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Digital_Skola-Cloud_Engineer_(Excellent)-0D9488?style=flat-square" alt="Digital Skola" />
+      </td>
       <td>Digital Skola</td>
       <td><code>005/BC/GRD/CE6/X/2026</code></td>
       <td>Okt 2026</td>
@@ -92,26 +105,48 @@ portofolio: https://alfanmahardhika.vercel.app
 
 ---
 
-### `// 03. TECH STACK & TOOLS`
+### Tech Stack & Security Tools
 
 <table width="100%">
   <thead>
     <tr>
-      <th align="center" width="50%">Cloud, Container, Linux &amp; DevOps</th>
-      <th align="center" width="50%">Backend, Frontend &amp; Database</th>
+      <th align="left" width="24%">Kategori</th>
+      <th align="left" width="76%">Teknologi &amp; Framework</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center">
-        <br />
-        <img src="https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,linux,bash,git,github&theme=dark" alt="Cloud and DevOps Stack" />
-        <br /><br />
+      <td><strong>Cloud &amp; DevOps</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+        <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
       </td>
-      <td align="center">
-        <br />
-        <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,react,html,css,postgres,sqlite&theme=dark" alt="Software Engineering Stack" />
-        <br /><br />
+    </tr>
+    <tr>
+      <td><strong>Security &amp; SOC</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B91C1C?style=for-the-badge&logo=shield&logoColor=white" alt="MITRE ATT&CK" />
+        <img src="https://img.shields.io/badge/NIST_SP_800--61-1E3A8A?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="NIST SP 800-61" />
+        <img src="https://img.shields.io/badge/Falco_eBPF-00AEC7?style=for-the-badge&logo=cncf&logoColor=white" alt="Falco eBPF" />
+        <img src="https://img.shields.io/badge/Trivy_Scanner-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Trivy" />
+        <img src="https://img.shields.io/badge/Calico_NetPol-F59E0B?style=for-the-badge&logo=tigera&logoColor=black" alt="Calico" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Backend &amp; Frontend</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
       </td>
     </tr>
   </tbody>
@@ -119,7 +154,7 @@ portofolio: https://alfanmahardhika.vercel.app
 
 ---
 
-### `// 04. PROYEK UNGGULAN (CLOUDSECOPS, SOC & ENGINEERING)`
+### Proyek Unggulan (CloudSecOps, SOC & Engineering)
 
 <table width="100%">
   <thead>
@@ -165,12 +200,18 @@ portofolio: https://alfanmahardhika.vercel.app
 
 ---
 
-### `// 05. AKTIVITAS & KONTRIBUSI GITHUB`
+### Aktivitas & Kontribusi GitHub
 
 <div align="center">
+
   <a href="https://github.com/Alfan2005">
-    <img src="https://streak-stats.demolab.com?user=Alfan2005&theme=dark&hide_border=true&background=0D1117&ring=FAFAFA&fire=FAFAFA&currStreakLabel=FAFAFA&sideNums=FAFAFA&sideLabels=A3A3A3&dates=737373" alt="Alfan2005 GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=Alfan2005&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8" alt="Alfan2005 GitHub Streak" />
   </a>
+
   <br /><br />
-  <sub>Lihat seluruh 07 proyek lengkap beserta 12 sertifikat terverifikasi di <a href="https://alfanmahardhika.vercel.app"><strong>alfanmahardhika.vercel.app</strong></a></sub>
+
+  <p>
+    Jelajahi seluruh <strong>07 proyek lengkap</strong> beserta <strong>12 sertifikat terverifikasi</strong> di <a href="https://alfanmahardhika.vercel.app"><strong>alfanmahardhika.vercel.app</strong></a>
+  </p>
+
 </div>
