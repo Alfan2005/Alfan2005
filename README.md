@@ -11,7 +11,7 @@ Fokus pada keamanan infrastruktur *Cloud & Kubernetes*, operasi *SOC / Blue Team
   <a href="https://alfanmahardhika.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio_Web-alfanmahardhika.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Web" />
   </a>
-  <a href="https://www.linkedin.com/in/alfan-mahardhika-yud-a-p-46a9b9350" target="_blank">
+  <a href="www.linkedin.com/in/alfan-mahardhika-yp" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Alfan_Mahardhika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:mahardhikayp86@gmail.com">
